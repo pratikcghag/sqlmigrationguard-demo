@@ -1,0 +1,13 @@
+{
+  "dialect": "sqlserver",
+  "engineEdition": "azure-sql",
+  "protectedTables": [],
+  "excludePaths": ["Migrations/Archive", "TestData"],
+  "rules": {
+    "SMG001": "error",
+    "SMG002": "error",
+    "SMG004": "error",
+    "SMG013": "info",
+    "SMG014": "info"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "fingerprint": "0d350036b619b810",
+      "ruleId": "SMG002",
+      "relativePath": "Shop/Migrations/20261224111630_DropOrderNotes.cs",
+      "codeSnippet": "migrationBuilder.DropColumn("
+    }
+  ]
+}

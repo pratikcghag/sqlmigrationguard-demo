@@ -10,5 +10,5 @@ public class Customer
     public required string Name { get; set; }
 
     [MaxLength(30)]
-    public string? Phone { get; set; }
+    public string? PhoneNumber { get; set; }
 }

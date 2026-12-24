@@ -10,14 +10,11 @@ public class Order
     public int CustomerId { get; set; }
     public Customer? Customer { get; set; }
 
-    [Precision(18, 2)]
+    [Precision(18, 4)]
     public decimal Total { get; set; }
 
     [MaxLength(20)]
     public string? Status { get; set; }
-
-    [MaxLength(20)]
-    public string? LegacyCode { get; set; }
 
     [MaxLength(3)]
     public string? Currency { get; set; }
